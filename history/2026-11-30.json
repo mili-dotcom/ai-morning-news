@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Why I can't sell you a €1 email inbox",
+    "source": "Hacker News",
+    "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 712
+  },
+  {
+    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+    "source": "Hacker News",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 618
+  },
+  {
+    "title": "If you want failover to work well, use it often",
+    "source": "Hacker News",
+    "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 327
+  },
+  {
+    "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+    "source": "Hacker News",
+    "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 317
+  },
+  {
+    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+    "source": "Hacker News",
+    "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 298
+  },
+  {
+    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+    "source": "Hacker News",
+    "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 255
+  },
+  {
+    "title": "Claude and I found a dwarf planet candidate",
+    "source": "Hacker News",
+    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 204
+  },
+  {
+    "title": "Get a Cable Modem Go to Jail (1999)",
+    "source": "Hacker News",
+    "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 202
+  },
+  {
+    "title": "Are atmospheric CO2 levels lowering our intelligence and making us anxious?",
+    "source": "Hacker News",
+    "url": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 114
+  },
+  {
+    "title": "So you want to build a mainstream formally verifiable language",
+    "source": "Hacker News",
+    "url": "https://danilafe.com/blog/verifiable_language/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 103
+  },
+  {
+    "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+    "source": "Hacker News",
+    "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 76
+  },
+  {
+    "title": "Study explains why radiation-triggered failures occur in electronics",
+    "source": "Hacker News",
+    "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 58
+  },
+  {
+    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  }
+]
