@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+    "source": "Hacker News",
+    "url": "https://github.com/QuixiAI/nvdriver",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 893
+  },
+  {
+    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+    "source": "Hacker News",
+    "url": "https://cirg.org/statements/1/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 681
+  },
+  {
+    "title": "Cryptanalytic result from Anthropic: paper title leaked",
+    "source": "Hacker News",
+    "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 550
+  },
+  {
+    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+    "source": "Hacker News",
+    "url": "https://weights-as-code.pages.dev/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 513
+  },
+  {
+    "title": "CrowdGPT – A Collaboratively Trained AI",
+    "source": "Hacker News",
+    "url": "https://www.crowdgpt.net/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 477
+  },
+  {
+    "title": "A Visual Guide to Agent Harnesses",
+    "source": "Hacker News",
+    "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 313
+  },
+  {
+    "title": "People must remain in control of the future",
+    "source": "Hacker News",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 260
+  },
+  {
+    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+    "source": "Hacker News",
+    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 227
+  },
+  {
+    "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+    "source": "Hacker News",
+    "url": "https://blog.cloudflare.com/open-clairic/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 175
+  },
+  {
+    "title": "Show HN: Understanding FAT16 – an interactive filesystem explainer",
+    "source": "Hacker News",
+    "url": "https://fat16.asciitweezers.com/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 91
+  },
+  {
+    "title": "Cause of FAA systems failure that grounded flights nationwide identified",
+    "source": "Hacker News",
+    "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  },
+  {
+    "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  }
+]
