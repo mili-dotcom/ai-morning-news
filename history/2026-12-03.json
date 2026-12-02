@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+    "source": "Hacker News",
+    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 447
+  },
+  {
+    "title": "Code-driven AI illustrations are more useful than images from image models",
+    "source": "Hacker News",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 415
+  },
+  {
+    "title": "Objections to \"AI\"",
+    "source": "Hacker News",
+    "url": "https://eugenrochko.com/robots",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 401
+  },
+  {
+    "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+    "source": "Hacker News",
+    "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 317
+  },
+  {
+    "title": "The Bitter Lesson Ate Your AI Factory",
+    "source": "Hacker News",
+    "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 289
+  },
+  {
+    "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+    "source": "Hacker News",
+    "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 254
+  },
+  {
+    "title": "TCP/IP over the air with LinHT",
+    "source": "Hacker News",
+    "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 202
+  },
+  {
+    "title": "Repository Is Maintained by the New Official Heretic Community",
+    "source": "Hacker News",
+    "url": "https://github.com/Vinay-Umrethe/heretic",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 201
+  },
+  {
+    "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+    "source": "Hacker News",
+    "url": "https://caveman.so/news/introducing-caveling-2-mini",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 152
+  },
+  {
+    "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+    "source": "Hacker News",
+    "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 149
+  },
+  {
+    "title": "AI 'Prepping' for the Medium Term",
+    "source": "Hacker News",
+    "url": "https://anil.recoil.org/notes/ai-prepping",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 87
+  },
+  {
+    "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+    "source": "Hacker News",
+    "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 67
+  },
+  {
+    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  },
+  {
+    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  }
+]
