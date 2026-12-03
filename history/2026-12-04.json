@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "source": "Hacker News",
+    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 978
+  },
+  {
+    "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+    "source": "Hacker News",
+    "url": "https://www.grilled.media/feed-a-bee/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 464
+  },
+  {
+    "title": "Rex is now available to everyone",
+    "source": "Hacker News",
+    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 456
+  },
+  {
+    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+    "source": "Hacker News",
+    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 347
+  },
+  {
+    "title": "Agent harnesses need their eBPF",
+    "source": "Hacker News",
+    "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 278
+  },
+  {
+    "title": "Post-quantum key exchange in Tailscale v1.106",
+    "source": "Hacker News",
+    "url": "https://tailscale.com/blog/pqc-key-exchange",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 195
+  },
+  {
+    "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+    "source": "Hacker News",
+    "url": "https://github.com/giovantenne/nixorium",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 106
+  },
+  {
+    "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
+    "source": "Hacker News",
+    "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 102
+  },
+  {
+    "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+    "source": "Hacker News",
+    "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 91
+  },
+  {
+    "title": "The most important indicator in AI hasn’t turned red yet",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  },
+  {
+    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  },
+  {
+    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  },
+  {
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  },
+  {
+    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  }
+]
