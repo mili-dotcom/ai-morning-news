@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "source": "Hacker News",
+    "url": "https://an.dywa.ng/ecc.html",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 807
+  },
+  {
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "source": "Hacker News",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 581
+  },
+  {
+    "title": "Intellectual Debt After Generative AI",
+    "source": "Hacker News",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 511
+  },
+  {
+    "title": "Post-quantum key exchange in Tailscale v1.106",
+    "source": "Hacker News",
+    "url": "https://tailscale.com/blog/pqc-key-exchange",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 505
+  },
+  {
+    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "source": "Hacker News",
+    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 402
+  },
+  {
+    "title": "Claude still falls for old jailbreak exploits",
+    "source": "Hacker News",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 324
+  },
+  {
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "source": "Hacker News",
+    "url": "https://echo.ls/dots-cwc/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 296
+  },
+  {
+    "title": "Plain Text Accounting",
+    "source": "Hacker News",
+    "url": "https://plaintextaccounting.org/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 175
+  },
+  {
+    "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+    "source": "Hacker News",
+    "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 144
+  },
+  {
+    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "source": "Hacker News",
+    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 110
+  },
+  {
+    "title": "C64 3D first person game written in assembly by an LLM",
+    "source": "Hacker News",
+    "url": "https://github.com/needlestack/lest-c64",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 110
+  },
+  {
+    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "source": "Hacker News",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 98
+  },
+  {
+    "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+    "source": "Hacker News",
+    "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 94
+  },
+  {
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  },
+  {
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  }
+]
