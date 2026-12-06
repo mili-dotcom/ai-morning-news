@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "source": "Hacker News",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 957
+  },
+  {
+    "title": "Intellectual Debt After Generative AI",
+    "source": "Hacker News",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 693
+  },
+  {
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "source": "Hacker News",
+    "url": "https://mistral.ai/products/vibe/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 345
+  },
+  {
+    "title": "Anthropic is not living up to its ideals",
+    "source": "Hacker News",
+    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 316
+  },
+  {
+    "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+    "source": "Hacker News",
+    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 169
+  },
+  {
+    "title": "The bitter lesson for agent memory",
+    "source": "Hacker News",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 154
+  },
+  {
+    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+    "source": "Hacker News",
+    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 125
+  },
+  {
+    "title": "OpenAI mcpfs: MCP Filesystem Tools",
+    "source": "Hacker News",
+    "url": "https://github.com/openai/mcpfs",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 120
+  },
+  {
+    "title": "I gave Claude a $100 drone and some instructions",
+    "source": "Hacker News",
+    "url": "https://oleksgorpynich.com/blog/claude-drone",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 67
+  },
+  {
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Jensen Huang does not recall",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  },
+  {
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  },
+  {
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  }
+]
