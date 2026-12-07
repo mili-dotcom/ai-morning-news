@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "source": "Hacker News",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 1223
+  },
+  {
+    "title": "LLM UI smells and how to avoid them",
+    "source": "Hacker News",
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 817
+  },
+  {
+    "title": "The bitter lesson for agent memory",
+    "source": "Hacker News",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 584
+  },
+  {
+    "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+    "source": "Hacker News",
+    "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 521
+  },
+  {
+    "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+    "source": "Hacker News",
+    "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 231
+  },
+  {
+    "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+    "source": "Hacker News",
+    "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 221
+  },
+  {
+    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "source": "Hacker News",
+    "url": "https://twitter.com/game00dev/status/2129709935953076495",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 213
+  },
+  {
+    "title": "NSA weighing restrictions on AI-powered cryptography work",
+    "source": "Hacker News",
+    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 199
+  },
+  {
+    "title": "Learnings from running an LLM honeypot network",
+    "source": "Hacker News",
+    "url": "https://vectoral.com/blog/llm-honeypot-network",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 84
+  },
+  {
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  },
+  {
+    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  }
+]
