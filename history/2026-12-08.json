@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Critical Vulnerability Chain in TeamViewer Clients",
+    "source": "Hacker News",
+    "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 550
+  },
+  {
+    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+    "source": "Hacker News",
+    "url": "https://cohere.com/blog/transcribe-2",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 346
+  },
+  {
+    "title": "Tesla and SpaceX end talks over merger",
+    "source": "Hacker News",
+    "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+    "category": "自动驾驶",
+    "emoji": "🚗",
+    "hotness": 345
+  },
+  {
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50796504",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 309
+  },
+  {
+    "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+    "source": "Hacker News",
+    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 133
+  },
+  {
+    "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+    "source": "Hacker News",
+    "url": "https://github.com/gfire-sigs/gvx",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 68
+  },
+  {
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  },
+  {
+    "title": "Suno wants to redefine what counts as AI-generated music with new label",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "category": "自动驾驶",
+    "emoji": "🚗",
+    "hotness": 55
+  },
+  {
+    "title": "Cohere updates its open source transcription model, launches a nano version",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  }
+]
