@@ -1,0 +1,122 @@
+[
+  {
+    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "source": "Hacker News",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 819
+  },
+  {
+    "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+    "source": "Hacker News",
+    "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 753
+  },
+  {
+    "title": "State of AI, 2026",
+    "source": "Hacker News",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 423
+  },
+  {
+    "title": "Local LLM development is here?",
+    "source": "Hacker News",
+    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 335
+  },
+  {
+    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "source": "Hacker News",
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 310
+  },
+  {
+    "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+    "source": "Hacker News",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 151
+  },
+  {
+    "title": "I am curious about the anti-AI motivations",
+    "source": "Hacker News",
+    "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 103
+  },
+  {
+    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+    "category": "自动驾驶",
+    "emoji": "🚗",
+    "hotness": 55
+  },
+  {
+    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  },
+  {
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  },
+  {
+    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  }
+]
