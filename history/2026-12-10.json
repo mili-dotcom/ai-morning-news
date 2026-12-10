@@ -1,0 +1,122 @@
+[
+  {
+    "title": "After Oakland installed classroom air purifiers, kids missed less school",
+    "source": "Hacker News",
+    "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 612
+  },
+  {
+    "title": "Theta – A foundation model trained on neural network weights directly",
+    "source": "Hacker News",
+    "url": "https://weightspacelabs.ai/theta/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 555
+  },
+  {
+    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+    "source": "Hacker News",
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 423
+  },
+  {
+    "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+    "source": "Hacker News",
+    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 346
+  },
+  {
+    "title": "GPUI Has Its Own Repository",
+    "source": "Hacker News",
+    "url": "https://zed.dev/blog/gpui-own-repository",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 252
+  },
+  {
+    "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+    "source": "Hacker News",
+    "url": "https://github.com/facebookresearch/universal-brain",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 240
+  },
+  {
+    "title": "Looks like the intelligence explosion will happen in 2027 after all",
+    "source": "Hacker News",
+    "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 214
+  },
+  {
+    "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+    "source": "Hacker News",
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 183
+  },
+  {
+    "title": "Anthropic announces Explore, a Claude artifacts app store",
+    "source": "Hacker News",
+    "url": "https://claude.com/resources/articles/explore-artifacts",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 143
+  },
+  {
+    "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+    "source": "Hacker News",
+    "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 89
+  },
+  {
+    "title": "Oil Wells Hidden in Plain Sight in L.A",
+    "source": "Hacker News",
+    "url": "https://lamag.com/technology/hidden-oil-wells/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 82
+  },
+  {
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  },
+  {
+    "title": "Former product chief at X launches trust infrastructure startup called Foil",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  }
+]
