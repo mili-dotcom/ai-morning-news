@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+    "source": "Hacker News",
+    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 2002
+  },
+  {
+    "title": "GPT-6.3 Astra",
+    "source": "Hacker News",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 1504
+  },
+  {
+    "title": "Is your son an open source AI hacker?",
+    "source": "Hacker News",
+    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 1123
+  },
+  {
+    "title": "OpenFace – A permanent archive for open-source AI models",
+    "source": "Hacker News",
+    "url": "https://openface.co/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 958
+  },
+  {
+    "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+    "source": "Hacker News",
+    "url": "https://twitter.com/jcenters/status/2131159012800626885",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 458
+  },
+  {
+    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "source": "Hacker News",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 427
+  },
+  {
+    "title": "Ask HN: Technical books for learning AI?",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50854831",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 237
+  },
+  {
+    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+    "source": "Hacker News",
+    "url": "https://arxiv.org/abs/2509.24372",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 211
+  },
+  {
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "source": "Hacker News",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 182
+  },
+  {
+    "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+    "source": "Hacker News",
+    "url": "https://eraofai.org/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 70
+  },
+  {
+    "title": "France's first electronic instrument library to open in Saint-Denis",
+    "source": "Hacker News",
+    "url": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 61
+  },
+  {
+    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  }
+]
