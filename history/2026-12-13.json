@@ -1,0 +1,122 @@
+[
+  {
+    "title": "GPT-6.3 Astra",
+    "source": "Hacker News",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 1726
+  },
+  {
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "source": "Hacker News",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 731
+  },
+  {
+    "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+    "source": "Hacker News",
+    "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 200
+  },
+  {
+    "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+    "source": "Hacker News",
+    "url": "https://github.com/tuct/alpstuga-esphome",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 104
+  },
+  {
+    "title": "A Brain Tumor Patient's Journey",
+    "source": "Hacker News",
+    "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 91
+  },
+  {
+    "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+    "source": "Hacker News",
+    "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 62
+  },
+  {
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  },
+  {
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  },
+  {
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  },
+  {
+    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Jensen Huang had another bad day in Congress",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  }
+]
