@@ -5,7 +5,7 @@
     "url": "https://api-docs.deepseek.com/zh-cn/updates/",
     "category": "开源模型",
     "emoji": "🧠",
-    "hotness": 2283
+    "hotness": 2339
   },
   {
     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
@@ -13,71 +13,39 @@
     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
     "category": "开源模型",
     "emoji": "🧠",
-    "hotness": 804
+    "hotness": 920
   },
   {
-    "title": "Gemini Agent",
+    "title": "Go Contributions in the LLM Era",
     "source": "Hacker News",
-    "url": "https://gemini.google/overview/agent/",
+    "url": "https://go.dev/blog/llm-era",
     "category": "开源模型",
     "emoji": "🧠",
-    "hotness": 599
+    "hotness": 437
   },
   {
-    "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+    "title": "AI was cheap until we couldn't work without it",
     "source": "Hacker News",
-    "url": "https://twitter.com/paulg/status/2132515722815316160",
+    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
     "category": "开源模型",
     "emoji": "🧠",
-    "hotness": 281
+    "hotness": 245
   },
   {
-    "title": "GPUI Kit 1.0",
+    "title": "AI attack tools are making margin calls on tech debt",
     "source": "Hacker News",
-    "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
-    "category": "芯片算力",
-    "emoji": "📊",
-    "hotness": 243
-  },
-  {
-    "title": "Show HN: Grad – open-source post-training stack for developers",
-    "source": "Hacker News",
-    "url": "https://github.com/gradiated/grad",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
     "category": "开源模型",
     "emoji": "🧠",
-    "hotness": 214
+    "hotness": 219
   },
   {
-    "title": "LLM Memory Calculator",
+    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
     "source": "Hacker News",
-    "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-    "category": "开源模型",
-    "emoji": "🧠",
-    "hotness": 145
-  },
-  {
-    "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-    "source": "Hacker News",
-    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-    "category": "开源模型",
-    "emoji": "🧠",
-    "hotness": 141
-  },
-  {
-    "title": "Brazil's Nubank will provide an MCP server for AI agents",
-    "source": "Hacker News",
-    "url": "https://nu-mcp.nubank.com.br/?lang=en",
-    "category": "开源模型",
-    "emoji": "🧠",
-    "hotness": 108
-  },
-  {
-    "title": "Haiku Activity and Contract Report, November 2026",
-    "source": "Hacker News",
-    "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-    "category": "开源模型",
-    "emoji": "🧠",
-    "hotness": 103
+    "url": "https://jo3-l.dev/posts/chonky-sdk/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 217
   },
   {
     "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
@@ -85,38 +53,70 @@
     "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
     "category": "开源模型",
     "emoji": "🧠",
-    "hotness": 94
+    "hotness": 180
   },
   {
-    "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+    "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
     "source": "Hacker News",
-    "url": "https://news.ycombinator.com/item?id=50891739",
-    "category": "开源模型",
-    "emoji": "🧠",
-    "hotness": 76
-  },
-  {
-    "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
-    "source": "Hacker News",
-    "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
-    "category": "开源模型",
-    "emoji": "🧠",
-    "hotness": 65
-  },
-  {
-    "title": "Nvidia reportedly pauses AI chip shipments to China",
-    "source": "TechCrunch AI",
-    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "url": "https://github.com/cleett/amda",
     "category": "芯片算力",
     "emoji": "📊",
+    "hotness": 172
+  },
+  {
+    "title": "Way faster lossless compression with LLMs",
+    "source": "Hacker News",
+    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 135
+  },
+  {
+    "title": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
+    "source": "Hacker News",
+    "url": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 70
+  },
+  {
+    "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+    "source": "Hacker News",
+    "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 68
+  },
+  {
+    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "category": "开源模型",
+    "emoji": "🧠",
     "hotness": 55
   },
   {
-    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
     "source": "TechCrunch AI",
-    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
     "category": "融资创投",
     "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "category": "芯片算力",
+    "emoji": "📊",
     "hotness": 55
   }
 ]
