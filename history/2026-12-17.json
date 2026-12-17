@@ -1,0 +1,122 @@
+[
+  {
+    "title": "I don't want your goddamn Claude output",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50927814",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 1024
+  },
+  {
+    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "source": "Hacker News",
+    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 565
+  },
+  {
+    "title": "Opensky – Open-source alternative to OpenAI Skydive",
+    "source": "Hacker News",
+    "url": "https://github.com/saadkamal/opensky",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 444
+  },
+  {
+    "title": "Allstate has been attacked almost continuously by AI tools",
+    "source": "Hacker News",
+    "url": "https://www.allstate.com/serviceupdate",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 434
+  },
+  {
+    "title": "AI undermines decades of research on effective problem solving",
+    "source": "Hacker News",
+    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 384
+  },
+  {
+    "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+    "source": "Hacker News",
+    "url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 142
+  },
+  {
+    "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+    "source": "Hacker News",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 135
+  },
+  {
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "source": "Hacker News",
+    "url": "https://wisdomtable.ai/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 134
+  },
+  {
+    "title": "LoomNano: Three tiny transformers you can train from scratch",
+    "source": "Hacker News",
+    "url": "https://github.com/kaicianflone/LoomNano",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 88
+  },
+  {
+    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  },
+  {
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Google launches Titanium, its first dedicated frontier cyber model",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "State AGs say they don’t need new laws to rein in frontier AI",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  },
+  {
+    "title": "Muse arrives on Meta AI glasses in the US",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  }
+]
