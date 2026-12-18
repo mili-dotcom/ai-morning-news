@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50936177",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 633
+  },
+  {
+    "title": "Claude Conjectures",
+    "source": "Hacker News",
+    "url": "https://www.anthropic.com/conjectures",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 493
+  },
+  {
+    "title": "1Password autofill leaked name, email and partial card numbers",
+    "source": "Hacker News",
+    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 329
+  },
+  {
+    "title": "Pangram Bounty Claimed",
+    "source": "Hacker News",
+    "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 164
+  },
+  {
+    "title": "If AI takes all the jobs, what will people do all day?",
+    "source": "Hacker News",
+    "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 110
+  },
+  {
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Mercor acknowledges customers paused projects after security incident",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  },
+  {
+    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  },
+  {
+    "title": "Small pipes could be a big business—if Autofac can automate it",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Mistral takes aim at China’s open AI dominance with two new models",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "Lovable now lets you vibe-code native iOS and Android apps",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  },
+  {
+    "title": "Meta’s Muse wants to be the voice of your app",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  }
+]
