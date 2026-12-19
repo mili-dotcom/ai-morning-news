@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Anthropic's Rattle Language",
+    "source": "Hacker News",
+    "url": "https://github.com/anthropics/rattle",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 577
+  },
+  {
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "source": "Hacker News",
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 483
+  },
+  {
+    "title": "GPT‑Live‑1.2 with full-duplex video",
+    "source": "Hacker News",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 400
+  },
+  {
+    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "source": "Hacker News",
+    "url": "https://github.com/web-casa/divemakeup",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 273
+  },
+  {
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "source": "Hacker News",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 222
+  },
+  {
+    "title": "M 7.1 – East of Hokkaido, Japan",
+    "source": "Hacker News",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 155
+  },
+  {
+    "title": "Ask HN: What is the point of LICENCE in the AI age?",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50954030",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 145
+  },
+  {
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "Thinking Machines launches its real-time AI model in limited preview",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Mercor acknowledges customers paused projects after security incident",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  }
+]
