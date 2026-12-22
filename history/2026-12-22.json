@@ -1,0 +1,122 @@
+[
+  {
+    "title": "OpenAI Voyager",
+    "source": "Hacker News",
+    "url": "https://openai.com/index/voyager/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 565
+  },
+  {
+    "title": "Upload your agent logs to accelerate open-source LLM research",
+    "source": "Hacker News",
+    "url": "https://commontraces.org/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 515
+  },
+  {
+    "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+    "source": "Hacker News",
+    "url": "https://openai.com/index/gpt-ada-physics/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 342
+  },
+  {
+    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+    "source": "Hacker News",
+    "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 335
+  },
+  {
+    "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+    "source": "Hacker News",
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 284
+  },
+  {
+    "title": "I am not afraid for the future of mathematics",
+    "source": "Hacker News",
+    "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 225
+  },
+  {
+    "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+    "source": "Hacker News",
+    "url": "https://twitter.com/littmath/status/2135122318204526837",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 197
+  },
+  {
+    "title": "Kimi K3.2 Flash",
+    "source": "Hacker News",
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 181
+  },
+  {
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "source": "Hacker News",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 152
+  },
+  {
+    "title": "Apple Container (2025)",
+    "source": "Hacker News",
+    "url": "https://github.com/apple/container",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 142
+  },
+  {
+    "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+    "source": "Hacker News",
+    "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 136
+  },
+  {
+    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "source": "Hacker News",
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 104
+  },
+  {
+    "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+    "source": "Hacker News",
+    "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 78
+  },
+  {
+    "title": "The Secret Pipe Saving Europe's Most Fairytale Lake",
+    "source": "Hacker News",
+    "url": "https://practical.engineering/blog/2026/12/15/the-secret-pipe-saving-europes-most-fairytale-lake",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 66
+  },
+  {
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  }
+]
