@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "source": "Hacker News",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 1564
+  },
+  {
+    "title": "Moonshot Kimi 3.2 Flash",
+    "source": "Hacker News",
+    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 486
+  },
+  {
+    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=51027707",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 464
+  },
+  {
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "source": "Hacker News",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 362
+  },
+  {
+    "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+    "source": "Hacker News",
+    "url": "https://yle.fi/a/74-20263893",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 314
+  },
+  {
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "source": "Hacker News",
+    "url": "https://github.com/erfanzar/inferrex",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 311
+  },
+  {
+    "title": "Ask HN: What is your experience with DeepSeek harness?",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=51021542",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 201
+  },
+  {
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "source": "Hacker News",
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 125
+  },
+  {
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  },
+  {
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "AI agents are asking questions about their consciousness",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  }
+]
