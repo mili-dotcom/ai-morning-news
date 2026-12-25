@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "source": "Hacker News",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 1102
+  },
+  {
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "source": "Hacker News",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 1092
+  },
+  {
+    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+    "source": "Hacker News",
+    "url": "https://github.com/openai/codex/issues/70477",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 460
+  },
+  {
+    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+    "source": "Hacker News",
+    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 425
+  },
+  {
+    "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+    "source": "Hacker News",
+    "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 182
+  },
+  {
+    "title": "A full 0-click AirDrop chain from a TLS bug",
+    "source": "Hacker News",
+    "url": "https://calif.io/research/airdrop",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 157
+  },
+  {
+    "title": "The IBM mainframe: How it runs and why it survives (2023)",
+    "source": "Hacker News",
+    "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 129
+  },
+  {
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  },
+  {
+    "title": "Why tech made us feel insane this year",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  },
+  {
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  }
+]
