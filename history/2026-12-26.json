@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "source": "Hacker News",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 1899
+  },
+  {
+    "title": "The Grug Brained Developer (2022)",
+    "source": "Hacker News",
+    "url": "https://grugbrain.dev/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 585
+  },
+  {
+    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=51050528",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 260
+  },
+  {
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "source": "Hacker News",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 235
+  },
+  {
+    "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+    "source": "Hacker News",
+    "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 127
+  },
+  {
+    "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+    "source": "Hacker News",
+    "url": "https://github.com/daedlock/hyperbox",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 125
+  },
+  {
+    "title": "Evil Attractor States in LLMs",
+    "source": "Hacker News",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 79
+  },
+  {
+    "title": "Bash is the only tool a coding agent needs",
+    "source": "Hacker News",
+    "url": "https://ytimesy.com/blog/bash-only",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 67
+  },
+  {
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  },
+  {
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  },
+  {
+    "title": "Why tech made us feel insane this year",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  },
+  {
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  }
+]
