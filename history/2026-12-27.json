@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "source": "Hacker News",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 794
+  },
+  {
+    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "source": "Hacker News",
+    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 184
+  },
+  {
+    "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+    "source": "Hacker News",
+    "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 168
+  },
+  {
+    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "source": "Hacker News",
+    "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 146
+  },
+  {
+    "title": "CosyAI: Cooperative Self-Hosting",
+    "source": "Hacker News",
+    "url": "https://cosyai.org/cooperative-self-hosting/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 116
+  },
+  {
+    "title": "US bill would require identity checks to download certain AI models",
+    "source": "Hacker News",
+    "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 80
+  },
+  {
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  },
+  {
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  },
+  {
+    "title": "Why tech made us feel insane this year",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  },
+  {
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  }
+]
