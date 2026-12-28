@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "source": "Hacker News",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 1171
+  },
+  {
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "source": "Hacker News",
+    "url": "https://www.nippon.com/en/articles/-/58275",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 523
+  },
+  {
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "source": "Hacker News",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 470
+  },
+  {
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "source": "Hacker News",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 356
+  },
+  {
+    "title": "AI debt insurance cost surges to record level",
+    "source": "Hacker News",
+    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 186
+  },
+  {
+    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "source": "Hacker News",
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 143
+  },
+  {
+    "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+    "source": "Hacker News",
+    "url": "https://github.com/LewisOrton/tailremote",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 130
+  },
+  {
+    "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+    "source": "Hacker News",
+    "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  },
+  {
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  },
+  {
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  }
+]
