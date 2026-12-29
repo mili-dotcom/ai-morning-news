@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Anthropic is stealing researchers' work and banning their accounts?",
+    "source": "Hacker News",
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 1911
+  },
+  {
+    "title": "Time to DeClaude",
+    "source": "Hacker News",
+    "url": "https://de-claude.net/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 1415
+  },
+  {
+    "title": "US launches airstrikes on Cuba",
+    "source": "Hacker News",
+    "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 946
+  },
+  {
+    "title": "Check if Claude Desktop's hidden device check ran on your computer",
+    "source": "Hacker News",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 786
+  },
+  {
+    "title": "Linux man-pages are no longer maintained due to lack of funding",
+    "source": "Hacker News",
+    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 691
+  },
+  {
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "source": "Hacker News",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 655
+  },
+  {
+    "title": "Fraude – Anthropic Wall of Shame",
+    "source": "Hacker News",
+    "url": "https://edison-land.github.io/fraude/?lang=en",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 460
+  },
+  {
+    "title": "The Mind of a DeepSeek Engineer",
+    "source": "Hacker News",
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 377
+  },
+  {
+    "title": "What will enter the public domain in 2027?",
+    "source": "Hacker News",
+    "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 360
+  },
+  {
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "source": "Hacker News",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 153
+  },
+  {
+    "title": "Removing a fraud prevention test from Claude",
+    "source": "Hacker News",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 141
+  },
+  {
+    "title": "Biology won't fall to AI the way math did",
+    "source": "Hacker News",
+    "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 132
+  },
+  {
+    "title": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
+    "source": "Hacker News",
+    "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 122
+  },
+  {
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Can a word-guessing game keep AI under control?",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  }
+]
