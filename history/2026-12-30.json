@@ -1,0 +1,122 @@
+[
+  {
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "source": "Hacker News",
+    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 912
+  },
+  {
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "source": "Hacker News",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 698
+  },
+  {
+    "title": "Why Anthropic is a bad company",
+    "source": "Hacker News",
+    "url": "https://osano.ai/words/anthropic-is-evil",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 645
+  },
+  {
+    "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+    "source": "Hacker News",
+    "url": "https://github.com/kklemon/gpucc",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 114
+  },
+  {
+    "title": "ChatGPT is not your friend",
+    "source": "Hacker News",
+    "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 93
+  },
+  {
+    "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+    "source": "Hacker News",
+    "url": "https://melb.now/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 89
+  },
+  {
+    "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+    "source": "Hacker News",
+    "url": "https://github.com/colombo-77/trapman",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 74
+  },
+  {
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  },
+  {
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  },
+  {
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  },
+  {
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Can a word-guessing game keep AI under control?",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  }
+]
