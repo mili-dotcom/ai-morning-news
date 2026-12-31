@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Ladybird is now available for Windows",
+    "source": "Hacker News",
+    "url": "https://ladybird.org/posts/windows-alpha/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 968
+  },
+  {
+    "title": "How LLMs work, an intuitive and visual guide",
+    "source": "Hacker News",
+    "url": "https://www.jonathanlhuang.com/llms/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 791
+  },
+  {
+    "title": "SpaceX used Anthropic AI to train Grok",
+    "source": "Hacker News",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 465
+  },
+  {
+    "title": "Shrooms.md – recreational drugs for your agent",
+    "source": "Hacker News",
+    "url": "https://github.com/xraymemory/shrooms.md",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 425
+  },
+  {
+    "title": "A rare portrait of the newsroom on the night the Titanic sank",
+    "source": "Hacker News",
+    "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 166
+  },
+  {
+    "title": "Cryptography's Main-Character-Syndrome Problem",
+    "source": "Hacker News",
+    "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 152
+  },
+  {
+    "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+    "source": "Hacker News",
+    "url": "https://arxiv.org/abs/2612.40127",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 108
+  },
+  {
+    "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "source": "Hacker News",
+    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 102
+  },
+  {
+    "title": "Oooops they did it again [video]",
+    "source": "Hacker News",
+    "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 69
+  },
+  {
+    "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+    "source": "Hacker News",
+    "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 56
+  },
+  {
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  },
+  {
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  },
+  {
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  }
+]
