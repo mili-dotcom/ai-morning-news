@@ -1,0 +1,122 @@
+[
+  {
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "source": "Hacker News",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 1340
+  },
+  {
+    "title": "Claude Sift Beacon Evidence",
+    "source": "Hacker News",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 711
+  },
+  {
+    "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+    "source": "Hacker News",
+    "url": "https://twitter.com/thdxr/status/2138493207973376212",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 358
+  },
+  {
+    "title": "Ask HN: Good Alternatives to Claude?",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=51139409",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 176
+  },
+  {
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "source": "Hacker News",
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 142
+  },
+  {
+    "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+    "source": "Hacker News",
+    "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 135
+  },
+  {
+    "title": "AI isn't out of control. Its CEOs are",
+    "source": "Hacker News",
+    "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 98
+  },
+  {
+    "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=51140488",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 91
+  },
+  {
+    "title": "AI is coming up with math that even experts find strange",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "category": "开源模型",
+    "emoji": "🧠",
+    "hotness": 55
+  },
+  {
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  },
+  {
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "category": "大厂动态",
+    "emoji": "🏭",
+    "hotness": 55
+  },
+  {
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "category": "融资创投",
+    "emoji": "💰",
+    "hotness": 55
+  },
+  {
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "category": "芯片算力",
+    "emoji": "📊",
+    "hotness": 55
+  }
+]
